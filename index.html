@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjeevani Barua | Data, AI & Cybersecurity</title>
+  <meta name="description" content="Sanjeevani Barua – MSc Data Science student at Trinity College Dublin with a background in cybersecurity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Thin bar at the top that fills as you scroll -->
+  <div id="progress"></div>
+  <!-- Soft light that follows the mouse -->
+  <div id="glow" aria-hidden="true"></div>
+  <!-- Curtain that sweeps across when you jump between sections -->
+  <div id="curtain" aria-hidden="true"><span id="curtain-label" class="mono"></span></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav">
+    <a href="#home" class="logo">SB<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#beyond">Beyond Code</a>
+      <a href="#lens">Lens</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Dots on the right side showing which section you are in -->
+  <aside class="side-dots" aria-hidden="true"></aside>
+
+  <main>
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section id="home" class="hero" data-label="Hello">
+      <canvas id="constellation" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <p class="mono accent">Hi, I'm <span class="wave">👋</span></p>
+        <h1>Sanjeevani Barua</h1>
+        <h2>I'm a <span id="typed" class="typed"></span><span class="caret">|</span></h2>
+        <p class="lead">Data science student at Trinity College Dublin with a background in cybersecurity. I love learning how data tells a story and turning ideas into projects. When I'm not coding, I'm probably out for a run, making friends with a dog, or collecting people's stories.</p>
+        <div class="buttons">
+          <a href="Sanjeevani_Barua_CV.pdf" class="btn primary" target="_blank">Download CV</a>
+          <a href="https://www.linkedin.com/in/sanjeevanibarua" class="btn" target="_blank">LinkedIn</a>
+          <a href="https://github.com/Sanjeevani-Barua" class="btn" target="_blank">GitHub</a>
+        </div>
+      </div>
+      <img src="images/profile-photo.jpg" alt="Photo of Sanjeevani Barua" class="profile-pic">
+      <!-- Small "scroll" hint – fades away once you start scrolling -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About me">
+        <span class="mono">scroll</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/><path d="M6 4l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section id="about" data-label="About me">
+      <h2 class="section-title"><span class="num mono">01.</span> <span class="split">About Me</span></h2>
+      <div class="about-grid">
+        <div class="reveal-left">
+          <p>I'm Sanjeevani, a data science student at Trinity College Dublin. Growing up, home was wherever my family's next move took us. Every new city added a few more stories, cultures and friendships to my collection, and showed me that home isn't just a place, it's the people and moments you gather along the way.</p>
+          <p>I did my B.Tech in Computer Science with a specialisation in cybersecurity, where I learned how systems are built and how to keep them safe. Somewhere along the way, I found myself drawn to data: the patterns hiding inside it and the stories it can tell. Since then, I've been exploring machine learning, data and security, one project at a time. If all this coursework has taught me anything, it's that learning is less about finding the right answers and more about asking better questions.</p>
+          <p>What excites me next is bringing that curiosity into real-world work in data, AI and cybersecurity: building things that are useful, learning from brilliant people, and solving problems that actually matter.</p>
+
+          <!-- "Right now" card – update it every few weeks -->
+          <div class="now card">
+            <p class="mono accent now-title"><span class="pulse"></span> Right now I'm…</p>
+            <ul>
+              <li><span>📖</span><b>Learning:</b> deep learning, one model at a time</li>
+              <li><span>📚</span><b>Reading:</b> research papers, slowly turning them into a weekend habit</li>
+              <li><span>🎧</span><b>Listening to:</b> The Weeknd on repeat</li>
+              <li><span>🎯</span><b>Working towards:</b> finishing my dissertation, building more projects, and starting my career in data and AI</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card reveal-right facts-card">
+          <h3>Quick facts</h3>
+          <ul class="facts">
+            <li><span>📍</span><b>Based in</b> Dublin, Ireland</li>
+            <li><span>🎓</span><b>Studying</b> MSc Data Science, Trinity College Dublin</li>
+            <li><span>🧭</span><b>Background</b> Data Science &amp; Cybersecurity</li>
+            <li><span>💼</span><b>Open to</b> Graduate roles in Data, AI and Cyber</li>
+            <li><span>⚡</span><b>Fuelled by</b> late-night ideas, early-morning runs, snacks, playlists and stories</li>
+            <li><span>🌍</span><b>Fun fact</b> I'd already lived in ten cities before turning 22</li>
+            <li><span>🏃‍♀️</span><b>Happy place</b> a running trail with a good playlist</li>
+            <li><span>🐶</span><b>Weakness</b> I can't walk past a dog without saying hi</li>
+            <li><span>💬</span><b>Languages</b> English, Hindi</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 3. JOURNEY ===================== -->
+    <section id="journey" data-label="My journey">
+      <h2 class="section-title"><span class="num mono">02.</span> <span class="split">My Journey</span></h2>
+
+      <div class="places reveal">
+        <span class="mono muted-label">A few of the places I've called home:</span>
+        <span class="place">📍 Bhopal</span><span class="arrow">→</span>
+        <span class="place">📍 Delhi</span><span class="arrow">→</span>
+        <span class="place">📍 Gangtok</span><span class="arrow">→</span>
+        <span class="place">📍 Darjeeling</span><span class="arrow">→</span>
+        <span class="place">📍 Kolkata</span><span class="arrow">→</span>
+        <span class="place">📍 Bhubaneswar</span><span class="arrow">→</span>
+        <span class="place">📍 Dublin</span>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal" data-icon="🎓">
+          <span class="date mono">2026 – 2027</span>
+          <h3>MSc Data Science, Trinity College Dublin</h3>
+          <p>Moving to Ireland was my biggest leap yet. Now I'm going deeper into machine learning, AI and data, and learning how to live in a brand new city.</p>
+        </div>
+        <div class="timeline-item reveal" data-icon="🛡️">
+          <span class="date mono">Mar – Jun 2026</span>
+          <h3>Cyber Security Analyst Intern, TechCorp Solution</h3>
+          <p>My first real taste of security work: scanning networks, finding weak spots and explaining them clearly to the team.</p>
+        </div>
+        <div class="timeline-item reveal" data-icon="💼">
+          <span class="date mono">Apr – Jun 2025</span>
+          <h3>Trainee Intern (ERP), Sprint365, Hyderabad</h3>
+          <p>I learned how businesses actually run, sat in on client conversations and discovered I enjoy turning their needs into solutions.</p>
+        </div>
+        <div class="timeline-item reveal" data-icon="💻">
+          <span class="date mono">2022 – 2026</span>
+          <h3>B.Tech CSE (Cybersecurity), ITER Bhubaneswar</h3>
+          <p>Where it all came together. I specialised in cybersecurity, built my first ML projects and wrote my thesis on blockchain, finishing with a CGPA of 8.90.</p>
+        </div>
+        <div class="timeline-item reveal" data-icon="🏫">
+          <span class="date mono">2018 – 2020</span>
+          <h3>Loyola School, Bhubaneswar</h3>
+          <p>Science student, debate club regular, and one of the top 10 students to receive the Principal's Award in Class XII.</p>
+        </div>
+        <div class="timeline-item reveal" data-icon="🌱">
+          <span class="date mono">Growing up</span>
+          <h3>A new city every few years</h3>
+          <p>My family moved a lot, so new schools and new cities became normal. It taught me to adapt quickly and to find something to love about every place.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 4. PROJECTS (text tiles) ===================== -->
+    <section id="projects" data-label="Projects">
+      <h2 class="section-title"><span class="num mono">03.</span> <span class="split">Projects</span></h2>
+      <div class="project-grid">
+
+        <article class="project reveal" style="--tile:#2dd4bf">
+          <div class="project-top"><span class="project-icon">🧠</span><span class="mono project-kind">Deep Learning</span></div>
+          <h3>Brain Tumour MRI Segmentation</h3>
+          <p>Reading an MRI scan takes trained eyes and a lot of time. This project does a first pass automatically: a U-Net model outlines exactly where the tumour sits in a brain MRI, and a classifier tells which type it is (glioma, meningioma or pituitary). I trained it on the Figshare brain MRI dataset using Kaggle GPUs and turned it into a live demo where you can upload a scan and see the result in seconds. It taught me how much care medical data needs, from cleaning the images to checking every result.</p>
+          <div class="tags"><span>Python</span><span>U-Net</span><span>Deep Learning</span><span>Medical Imaging</span></div>
+          <div class="links">
+            <a href="https://github.com/Sanjeevani-Barua/brain-tumor-segmentation-classification" target="_blank">GitHub ↗</a>
+            <a href="https://huggingface.co/spaces/Sanjeevani009/brain-tumor-segmentation" target="_blank">Live demo ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--tile:#4ade80">
+          <div class="project-top"><span class="project-icon">🌳</span><span class="mono project-kind">Remote Sensing</span></div>
+          <h3>Amazon Deforestation Monitor</h3>
+          <p>The Amazon loses forest every year, and satellites can see it happening. This project uses Sentinel-2 satellite images of the Brazilian Amazon, a U-Net model to map where the forest is, and change detection to compare dates and find exactly where trees have disappeared. The results sit on an interactive map you can explore in your browser. It showed me how machine learning can track real changes in the world, not just make predictions on a screen.</p>
+          <div class="tags"><span>Sentinel-2</span><span>U-Net</span><span>Change Detection</span><span>Remote Sensing</span></div>
+          <div class="links">
+            <a href="https://github.com/Sanjeevani-Barua/amazon-deforestation-monitor" target="_blank">GitHub ↗</a>
+            <a href="https://sanjeevani-barua.github.io/amazon-deforestation-monitor/" target="_blank">Live map ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--tile:#f472b6">
+          <div class="project-top"><span class="project-icon">🎣</span><span class="mono project-kind">Cybersecurity + ML</span></div>
+          <h3>PhishLens</h3>
+          <p>One wrong click on a fake link is all it takes to get hacked, so I built a tool that spots phishing links before you click them. PhishLens breaks a URL into small clues, like its length, unusual symbols, suspicious words and how the domain is built, and an XGBoost model uses those clues to decide whether the link is safe or a scam. I wrapped it in a simple Streamlit app, so anyone can paste a link and get an answer in seconds. It's the project where my cybersecurity background and machine learning come together.</p>
+          <div class="tags"><span>XGBoost</span><span>scikit-learn</span><span>Streamlit</span><span>Cybersecurity</span></div>
+          <div class="links">
+            <a href="https://github.com/Sanjeevani-Barua/Phishing-URL-Detection" target="_blank">GitHub ↗</a>
+            <a href="https://phishlens-ai.streamlit.app/" target="_blank">Live demo ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--tile:#a78bfa">
+          <div class="project-top"><span class="project-icon">⛓️</span><span class="mono project-kind">Blockchain · Thesis</span></div>
+          <h3>CrowdFund DApp</h3>
+          <p>Crowdfunding usually asks people to trust that their money ends up in the right place. Our CrowdFund DApp removes that blind trust by running on the Ethereum blockchain, where every campaign and every donation is recorded openly and can't be quietly changed. It started as a team project under a professor and grew into the foundation of my thesis and a research paper. I built the frontend, focusing on making the app simple for people who had never used blockchain before.</p>
+          <div class="tags"><span>Blockchain</span><span>Ethereum</span><span>Frontend</span><span>Research</span></div>
+        </article>
+
+        <article class="project reveal" style="--tile:#fbbf24">
+          <div class="project-top"><span class="project-icon">🎬</span><span class="mono project-kind">Machine Learning</span></div>
+          <h3>Movie Recommendation System</h3>
+          <p>Ever finished a great movie and had no idea what to watch next? This system suggests similar films based on what actually makes them alike: their cast, crew and genres. It turns each movie's details into features, measures how close movies are to each other, and shows the best matches in a clean Streamlit app. It was one of my first end-to-end machine learning projects, taking me all the way from messy raw data to something people can actually use.</p>
+          <div class="tags"><span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>Recommender Systems</span></div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ===================== 5. EXPERIENCE, CERTIFICATIONS, SKILLS ===================== -->
+    <section id="experience" data-label="Experience">
+      <h2 class="section-title"><span class="num mono">04.</span> <span class="split">Experience &amp; Skills</span></h2>
+      <div class="exp-grid">
+        <div class="reveal-left">
+          <h3 class="sub">Experience</h3>
+          <div class="card exp">
+            <div class="exp-head">
+              <h4>Cyber Security Analyst Intern</h4>
+              <span class="mono date">Mar – Jun 2026</span>
+            </div>
+            <p class="org">TechCorp Solution Pvt Ltd</p>
+            <ul>
+              <li>Ran vulnerability assessments and network monitoring with Kali Linux tools such as Nmap and Wireshark.</li>
+              <li>Found open ports, exposed services and unusual traffic, and turned them into clear reports.</li>
+              <li>Helped the security team decide which fixes to tackle first.</li>
+            </ul>
+          </div>
+          <div class="card exp">
+            <div class="exp-head">
+              <h4>Trainee Intern, ERP (Microsoft Dynamics 365 F&amp;O)</h4>
+              <span class="mono date">Apr – Jun 2025</span>
+            </div>
+            <p class="org">Sprint365</p>
+            <ul>
+              <li>Trained on Microsoft Dynamics 365 Finance &amp; Operations and helped build solutions in it.</li>
+              <li>Joined requirement discussions with 5 clients to understand what their business needed.</li>
+              <li>Prepared presentations, reports and documentation in a team of 5–6.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <h3 class="sub">Certifications</h3>
+          <ul class="cert-list">
+            <li class="card"><b>Introduction to Modern AI</b><span>Cisco Networking Academy</span></li>
+            <li class="card"><b>Introduction to Cybersecurity</b><span>Cisco Networking Academy</span></li>
+            <li class="card"><b>Data Science</b><span>CodeWithHarry</span></li>
+            <li class="card"><b>SQL (4 star)</b><span>HackerRank</span></li>
+            <li class="card"><b>Java Skill Certification</b><span>HackerRank</span></li>
+            <li class="card"><b>Java Certification Test</b><span>Knowledge Gate</span></li>
+            <li class="card"><b>Job Simulations</b><span>Deloitte and AWS</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub skills-title reveal">Skills</h3>
+      <div class="skills">
+        <div class="skill-group reveal"><span class="mono skill-label">Languages</span>
+          <div class="tags big"><span>Python</span><span>Java</span><span>SQL</span></div></div>
+        <div class="skill-group reveal"><span class="mono skill-label">Data &amp; ML</span>
+          <div class="tags big"><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>Matplotlib</span><span>Data Cleaning &amp; Preprocessing</span><span>Machine Learning Algorithms</span><span>Deep Learning</span><span>Model Evaluation</span><span>Data Visualisation</span></div></div>
+        <div class="skill-group reveal"><span class="mono skill-label">Cybersecurity</span>
+          <div class="tags big"><span>Security Fundamentals</span><span>Cyber Ethics</span><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Vulnerability Assessment</span></div></div>
+        <div class="skill-group reveal"><span class="mono skill-label">Tools</span>
+          <div class="tags big"><span>Git/GitHub</span><span>Jupyter Notebook</span><span>Google Colab</span><span>VS Code</span><span>Streamlit</span><span>Overleaf</span></div></div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 6. BEYOND THE CODE ===================== -->
+    <section id="beyond" data-label="Beyond the code">
+      <h2 class="section-title"><span class="num mono">05.</span> <span class="split">Beyond the Code</span></h2>
+      <p class="lead reveal">There's a lot more to me than code. I'm happiest outdoors, around animals, or in a long conversation with someone who has a story to tell.</p>
+      <blockquote class="quote reveal">“Your life is always someone else's dream.”</blockquote>
+
+      <div class="hobby-grid">
+        <div class="card hobby reveal-zoom"><span class="emoji">🏃‍♀️</span><h4>Running</h4><p>My reset button. A good run clears my head better than anything.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">🥾</span><h4>Hiking</h4><p>Always up for a trail, especially with a view at the end.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">🐾</span><h4>Animals</h4><p>I volunteer at animal shelters and I've never met a dog I didn't like.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">✈️</span><h4>Travelling</h4><p>Moving around as a kid turned into a love of seeing new places.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">📚</span><h4>Reading &amp; Movies</h4><p>A good book or film is my favourite way to end a day.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">💬</span><h4>People &amp; Stories</h4><p>I love listening to people's experiences. Everyone has something to teach.</p></div>
+        <div class="card hobby reveal-zoom"><span class="emoji">🤝</span><h4>Volunteering</h4><p>I've volunteered at a disability camp in Hyderabad, and it stayed with me.</p></div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 7. LIFE THROUGH MY LENS (gallery) ===================== -->
+    <!-- To add a photo: put it in images/life/ and copy one <figure> block. Click a photo to open it big. -->
+    <section id="lens" data-label="Life through my lens">
+      <h2 class="section-title"><span class="num mono">06.</span> <span class="split">Life Through My Lens</span></h2>
+      <p class="lead reveal">Little moments I didn't want to forget: quiet streets, loud city lights, sea views and a few new friends along the way.</p>
+      <div class="gallery">
+        <figure class="reveal-photo"><img src="images/life/life-5-trinity.jpg" alt="Sanjeevani at Trinity College Dublin" loading="lazy"><figcaption>New campus, new chapter</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-1-sea-view.jpg" alt="Sea view through a green fence" loading="lazy"><figcaption>The sea always finds a way through</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-6-beckett-bridge.jpg" alt="Sanjeevani by the Samuel Beckett Bridge at night" loading="lazy"><figcaption>Evenings by the Samuel Beckett Bridge</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-3-elephant.jpg" alt="Sanjeevani with an elephant in the background" loading="lazy"><figcaption>Making friends, one elephant at a time</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-4-old-lane.jpg" alt="A colourful old lane with balconies" loading="lazy"><figcaption>Old lanes, older stories</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-2-cliffs.jpg" alt="Cliffs over turquoise water" loading="lazy"><figcaption>Where the trail meets the sea</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-8-liffey-night.jpg" alt="City lights reflected in the River Liffey" loading="lazy"><figcaption>City lights on the Liffey</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-7-bookshop.jpg" alt="Inside a big bookshop" loading="lazy"><figcaption>Happily lost in a bookshop</figcaption></figure>
+        <figure class="reveal-photo"><img src="images/life/life-9-run-club.jpg" alt="The Storyteller pub lit up for run club" loading="lazy"><figcaption>Run club nights: miles first, stories after</figcaption></figure>
+      </div>
+    </section>
+
+
+    <!-- ===================== 8. CONTACT ===================== -->
+    <section id="contact" class="contact" data-label="Say hello">
+      <h2 class="section-title center"><span class="num mono">07.</span> <span class="split">Get In Touch</span></h2>
+      <p class="lead center reveal">Whether it's a role, a project idea, a book recommendation or just a photo of your dog, I'd love to hear from you. My inbox is always open, and so is my curiosity.</p>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sanjeevanibarua@gmail.com&amp;su=Hello%20Sanjeevani" class="btn primary big-btn reveal-zoom" target="_blank" rel="noopener">Say hello 👋</a>
+      <div class="socials reveal">
+        <a href="mailto:sanjeevanibarua@gmail.com">sanjeevanibarua@gmail.com</a>
+        <a href="https://www.linkedin.com/in/sanjeevanibarua" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Sanjeevani-Barua" target="_blank">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="mono">Designed &amp; built by Sanjeevani Barua · <span id="year"></span></p>
+  </footer>
+
+  <!-- Big photo view for the gallery -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="lb-close" aria-label="Close">✕</button>
+    <button id="lb-prev" aria-label="Previous photo">‹</button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button id="lb-next" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
